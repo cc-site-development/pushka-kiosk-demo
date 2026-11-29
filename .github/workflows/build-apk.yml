@@ -3,6 +3,7 @@ name: Build APK
 on:
   push:
     branches: [main]
+    paths-ignore: ['**.md']
   workflow_dispatch:
 
 permissions:
@@ -39,4 +40,5 @@ jobs:
         with:
           tag_name: build-${{ github.run_number }}
           name: Pushka kiosk demo, build ${{ github.run_number }}
+          body: Created by Menachem Spielman for Colel Chabad.
           files: pushka-kiosk-demo.apk

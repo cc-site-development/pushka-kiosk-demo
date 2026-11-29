@@ -1,5 +1,7 @@
 # Pushka Demo (Android kiosk wrapper)
 
+Created by **Menachem Spielman** for Colel Chabad.
+
 A fullscreen, offline Android app that shows `app/src/main/assets/index.html`
 (the interactive Pushka demo). It requests no permissions and makes no network calls.
 
